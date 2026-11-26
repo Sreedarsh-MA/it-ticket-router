@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+data/embeddings_minilm.npy
+space/__pycache__/
